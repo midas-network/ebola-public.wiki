@@ -9,6 +9,8 @@ Following the presentations, participants discussed the effect of underreporting
 
 Data (un)availability was also identified as an issue. The Humanitarian Data Exchange and DRC/WHO situation reports were offered as two sources of publicly available data. The modeling coordination group is maintaining a list of resources useful to modelers. To add or access resources, contact crivers6@jhu.edu or visit the group’s [slack](https://join.slack.com/t/ebolamcg/shared_invite/enQtNzIwMDM1OTIwMDgxLTg4ZDEwMDA0MDAxODE2NTdmZmQxMmM5MDMyNmY3YzI2NDUwNDhhM2M1YWYyMjU3MDY3ZDE1ZjkzZGFmMzg5NDg).
 
+Slides are available through the [ebola-private Github repository](https://github.com/midas-network/ebola-private/tree/master/Slides/ConferenceCall_14Aug2019).
+
 # Call Information and Invitation
 Ebola DRC Modeling Coordination Call - August 14 from 1000-1100 ET
 
