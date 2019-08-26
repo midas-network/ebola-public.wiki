@@ -12,4 +12,4 @@ evaluation of the impact of interventions
 Would some of you already working on this outbreak have the bandwidth to run additional estimates/predictions for a multi-model comparison? If there is any interest in taking this further, or comments, please reach out to one of the [coordinators](https://github.com/midas-network/ebola-public). One would have to agree on common datasets, targets, and timeline. The implementation science modeling coordination group & NIH could offer some support for data compilation and coordination. If there was interest, one or more workshops could be organized once the challenge is underway to share results and identify data and modeling gaps for future outbreaks.
 
 # Next call
-Our next Ebola Modeling Coordination Group conference call is tentatively scheduled for September 11 at 11:00am ET. Details to follow.
+Our next Ebola Modeling Coordination Group conference call is tentatively scheduled for September 11 at 11:00am ET. Find details [here](https://github.com/midas-network/ebola-public/wiki/Conference-call-September-11).
