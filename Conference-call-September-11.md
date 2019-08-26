@@ -10,13 +10,6 @@ Co-hosted by the Fogarty Center, the Johns Hopkins Center for Health Security, t
 
 **Context:** The ongoing Ebola virus outbreak in the Democratic Republic of Congo was recently declared a Public Health Emergency of International Concern by the World Health Organization, underscoring the complex and challenging nature of the outbreak. During past outbreaks of Ebola and Zika, modeling coordination calls helped both modelers and public health partners to improve the utility of modeling and analytics in supporting public health decision making. The purpose of this meeting series is to resume those modeling coordination calls to support the DRC response. 
 
-**Objectives:**
-1.	Connect modelers and decision makers to ensure that models and analytics are available support the response;
-2.	Identify the most important and timely public health questions that modelers can help address;
-3.	Share the latest modeling results with academic colleagues and public health partners;
-4.	Reduce duplication of efforts (including potential sharing of computational code);
-5.	Identify and share relevant publicly-available resources like datasets (e.g case count data, mobility data, demographic data, vaccine coverage).
-
 **Anticipated Agenda: **
 
 11:00 – 11:05 Opening comments and roll call
