@@ -18,12 +18,13 @@ Link to International dial-in numbers
 Co-hosted by the Fogarty Center, the Johns Hopkins Center for Health Security, the Walter Reed Army Institute of Research, and the Outbreak Science and Model Implementation Working Group
 
 Anticipated Agenda: 
-10:00 – 10:10 Opening comments and roll call
-10:10 – 10:25 Dr. Bryan Lewis of University of Virginia
-Abstract: We simulate Ebola case counts in DRC using a meta population model at the spatial resolution of health zones in Nord Kivu and Ituri provinces. The connectivity among the health zones is estimated using a gravity model modulated by travel times instead of geodesic ('as the crow flies') distance, obtained by combining road and river networks. Case counts are calibrated with spatio-temporally varying transmissibility, and the model is used to forecast relative risk across health zones.”
-10:25 – 10:40  Dr. Alessandro Vespignani of Northeastern University
-Abstract: Our collaboration (NEU/UF/FH/FBK) has developed an agent-based model for specific locations and the North Kivu forecast the future number of cases in different health zones, and assess the effectiveness of different vaccination strategies. We also estimate the risk of National/International spread of Ebola virus by using a global mobility model. 
-10:40 – 11:00 Stakeholders (modelers, public health professionals, others) invited to ask questions, make suggestions, and share ideas. Broader discussion of current challenges and open questions in directing the response are also welcome.
+***10:00 – 10:10 Opening comments and roll call\**
+***10:10 – 10:25 Dr. Bryan Lewis of University of Virginia\**
+Abstract: We simulate Ebola case counts in DRC using a meta population model at the spatial resolution of health zones in Nord Kivu and Ituri provinces. The connectivity among the health zones is estimated using a gravity model modulated by travel times instead of geodesic ('as the crow flies') distance, obtained by combining road and river networks. Case counts are calibrated with spatio-temporally varying transmissibility, and the model is used to forecast relative risk across health zones.”\
+***10:25 – 10:40  Dr. Alessandro Vespignani of Northeastern University\**
+Abstract: Our collaboration (NEU/UF/FH/FBK) has developed an agent-based model for specific locations and the North Kivu forecast the future number of cases in different health zones, and assess the effectiveness of different vaccination strategies. We also estimate the risk of National/International spread of Ebola virus by using a global mobility model. \
+***10:40 – 11:00 Discussion.\***
+Stakeholders (modelers, public health professionals, others) invited to ask questions, make suggestions, and share ideas. Broader discussion of current challenges and open questions in directing the response are also welcome.
 
 Invited participants: Participants will be invited from academia (e.g. MIDAS members); the Federal Government (e.g. CDC, BARDA, DoD, USAID) and international organizations (e.g. MSF, WHO). There will be no restrictions on who can participate. 
 
