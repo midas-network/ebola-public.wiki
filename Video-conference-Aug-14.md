@@ -27,5 +27,3 @@ Abstract: Our collaboration (NEU/UF/FH/FBK) has developed an agent-based model f
 Stakeholders (modelers, public health professionals, others) invited to ask questions, make suggestions, and share ideas. Broader discussion of current challenges and open questions in directing the response are also welcome.  
 
 Invited participants: Participants will be invited from academia (e.g. MIDAS members); the Federal Government (e.g. CDC, BARDA, DoD, USAID) and international organizations (e.g. MSF, WHO). There will be no restrictions on who can participate. 
-
-*Participation and use of model output does not imply endorsement of any agency or institution and the accuracy of any model output is not guaranteed. Any discussion and modeling results are strictly for the internal discussion of this working group. Any dissemination of modeling results must be explicitly permitted by the presenting team. 
