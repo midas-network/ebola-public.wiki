@@ -1,0 +1,2 @@
+* [WHO Ebola Situation Reports (last updated June 2016)](https://www.who.int/csr/disease/ebola/situation-reports/archive/en/)  
+* [Digitized WHO Situation Reports by Caitlin Rivers (last updated Dec 2015)](https://github.com/cmrivers/ebola)
