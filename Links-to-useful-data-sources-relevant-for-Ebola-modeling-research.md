@@ -8,5 +8,9 @@
 * [Worldpop pregnancies per 100m, DRC](https://www.worldpop.org/geodata/summary?id=987)
 * [Demographics and health metrics, Democratic Republic of the Congo | Institute for Health Metrics and Evaluation](http://www.healthdata.org/democratic-republic-cong)
 
+# DRC Government Mailing list of Ebola Epidemiological Reports
+Subscribe [here](https://minisanterdc.us13.list-manage.com/subscribe?u=89e5755d2cca4840b1af93176&id=aedd23c530)  
+Past issues [here](https://us13.campaign-archive.com/home/?u=89e5755d2cca4840b1af93176&id=aedd23c530)
+
 # Disclaimer
 Listed data resources have not been curated or evaluated for quality and accuracy by the Ebola Interest Group, and should be used at the discretion of the user.
