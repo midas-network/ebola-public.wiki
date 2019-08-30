@@ -7,6 +7,7 @@
 * [Africa 1km scaled internal migration flows](https://www.worldpop.org/geodata/summary?id=1281)
 * [Worldpop pregnancies per 100m, DRC](https://www.worldpop.org/geodata/summary?id=987)
 * [Demographics and health metrics, Democratic Republic of the Congo | Institute for Health Metrics and Evaluation](http://www.healthdata.org/democratic-republic-cong)
+* [WHO Situation Report DRC Ebola outbreak](https://www.who.int/ebola/situation-reports/drc-2018/en/)
 
 # DRC Government Mailing list of Ebola Epidemiological Reports
 Subscribe [here](https://minisanterdc.us13.list-manage.com/subscribe?u=89e5755d2cca4840b1af93176&id=aedd23c530)  
