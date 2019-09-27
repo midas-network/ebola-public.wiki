@@ -15,3 +15,4 @@
 * [Spread of yellow fever virus outbreak in Angola and the Democratic Republic of the Congo 2015–16: a modelling study.](https://www.thelancet.com/action/showPdf?pii=S1473-3099%2816%2930513-8)
 * [Real-time predictions of the 2018-2019 Ebola virus disease outbreak in the Democratic Republic of the Congo using Hawkes point process models.](https://www.ncbi.nlm.nih.gov/pubmed/31395373)
 * [Estimating the impact of violent events on transmission in Ebola virus disease outbreak, Democratic Republic of the Congo, 2018-2019.](https://www.ncbi.nlm.nih.gov/pubmed/31378584)
+* [Fighting Rumors to Fight Ebola](https://centre.humdata.org/fighting-rumors-to-fight-ebola/?utm_medium=mailchimp&utm_content=newsletter)
