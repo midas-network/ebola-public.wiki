@@ -1,7 +1,7 @@
 # Content DRC outbreak 2018-present
 * [Conference call September 11](https://github.com/midas-network/ebola-public/wiki/Conference-call-September-11)
 * [Conference call August 14](https://github.com/midas-network/ebola-public/wiki/Conference-Call-Aug-14) 
-* [Links to useful data sources relevant for Ebola modeling research](https://github.com/midas-network/ebola-public/wiki/Links-to-useful-data-sources-relevant-for-Ebola-modeling-research)
+* [Links to useful data sources relevant for Ebola modeling research](https://github.com/midas-network/ebola-public/wiki/Links-to-data-sources-for-Ebola-DRC-2019)
 * [Links to literature relevant for Ebola modeling research](https://github.com/midas-network/ebola-public/wiki/Links-to-literature-relevant-for-Ebola-modeling-research)
 
 # Content West Africa outbreak 2014-2016
