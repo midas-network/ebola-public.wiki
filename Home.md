@@ -5,5 +5,5 @@
 * [Links to literature relevant for Ebola modeling research](https://github.com/midas-network/ebola-public/wiki/Links-to-literature-Ebola-DRC-2019)
 
 # Content West Africa outbreak 2014-2016
-* [Links to useful data sources](https://github.com/midas-network/ebola-public/wiki/Data-sources-Ebola-West-Africa-2014-2016)
+* [Links to useful data sources](https://github.com/midas-network/ebola-public/wiki/Links-to-data-sources-Ebola-West-Africa-2014-2016)
 * [Links to literature](https://github.com/midas-network/ebola-public/wiki/Links-to-literature-West-Africa-2014-2016)
