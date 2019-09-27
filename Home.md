@@ -6,4 +6,4 @@
 
 # Content West Africa outbreak 2014-2016
 * [Links to useful data sources](https://github.com/midas-network/ebola-public/wiki/Data-sources-Ebola-West-Africa-2014-2016)
-* [Links to literature](https://github.com/midas-network/ebola-public/wiki/Links-to-literature-about-West-Africa-2014-2016-outbreak)
+* [Links to literature](https://github.com/midas-network/ebola-public/wiki/Links-to-literature-West-Africa-2014-2016)
