@@ -1,3 +1,16 @@
+# Call Notes
+Approximately 40 participants joined from a range of sectors, including academia in the US and UK, the US Federal Government, and WHO.
+
+Anne Cori (Imperial College) presented on Ebola modeling work that is ongoing at the Centre for Global Infectious Disease Analytics. The team provides regular situation reports to WHO HQs and to other partners, including reports on broad trends in incidence, hospital bed demand, and vaccine demand. They are also conducting ad hoc analysis to address specific questions relevant to the response. For additional details, contact Dr. Cori at a.cori@imperial.ac.uk.
+
+James Munday (LSHTM) presented on efforts to use a gravity model to forecast the risk of Ebola cases in each health zone in the region of the current outbreak, with a focus on previously unaffected zones. These results inform the planning of phase 3 clinical trials, which enroll participants in regions with no previous Ebola vaccination. For additional details, contact Dr. Munday at James.Munday@lshtm.ac.uk or visit https://epiforecasts.io/ebola-drc/. 
+
+Following the presentations, participants discussed alternatives to using a gravity model for spatial forecasting; whether the Ebola models are adequately capturing changes in delays in reporting; and potential causes of spikes in reproductive numbers.  
+
+To continue coordination, please join our slack channel (ebolamcg.slack.com) at: https://join.slack.com/t/ebolamcg/shared_invite/enQtNzIwMDM1OTIwMDgxLTg4ZDEwMDA0MDAxODE2NTdmZmQxMmM5MDMyNmY3YzI2NDUwNDhhM2M1YWYyMjU3MDY3ZDE1ZjkzZGFmMzg5NDg
+
+
+# Call Information
 **Ebola DRC Modeling Coordination Call**
 
 **October 9 from 10:00-11:00 ET**
