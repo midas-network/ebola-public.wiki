@@ -9,6 +9,8 @@ Following the presentations, participants discussed alternatives to using a grav
 
 To continue coordination, please join our slack channel (ebolamcg.slack.com) at: https://join.slack.com/t/ebolamcg/shared_invite/enQtNzIwMDM1OTIwMDgxLTg4ZDEwMDA0MDAxODE2NTdmZmQxMmM5MDMyNmY3YzI2NDUwNDhhM2M1YWYyMjU3MDY3ZDE1ZjkzZGFmMzg5NDg
 
+Slides from this call can be found on the ebola-private GitHub page [here](https://github.com/midas-network/ebola-private/tree/master/Slides/ConferenceCall_9Oct2019).
+
 
 # Call Information
 **Ebola DRC Modeling Coordination Call**
