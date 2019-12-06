@@ -1,4 +1,5 @@
 # Content DRC outbreak 2018-present
+* [Conference call December 12](https://github.com/midas-network/ebola-public/wiki/Conference-call-December-12)
 * [Conference call November 15](https://github.com/midas-network/ebola-public/wiki/Conference-call-November-15)
 * [Conference call October 9](https://github.com/midas-network/ebola-public/wiki/Conference-call-October-9)
 * [Conference call September 11](https://github.com/midas-network/ebola-public/wiki/Conference-call-September-11)
